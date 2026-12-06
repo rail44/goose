@@ -1,4 +1,4 @@
-use agent_client_protocol::schema::v1::{
+use agent_client_protocol::v1::schema::{
     AvailableCommand, ContentBlock, McpServer, Meta, SessionInfo,
 };
 use agent_client_protocol::{JsonRpcRequest, JsonRpcResponse};
